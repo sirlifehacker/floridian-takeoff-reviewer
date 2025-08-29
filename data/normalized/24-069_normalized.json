@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0",
+  "sheet_reference": "24-069",
+  "items": {
+    "Turf_Area": {
+      "quantity": 4321.0,
+      "unit": "EA",
+      "provenance": [
+        {
+          "how_measured": "from table row",
+          "sheet_reference": "24-069",
+          "source_row": {
+            "desc": "PROPOSED ARTIFICIAL TURF\nMANUFACTURER: SYN LAWN\nMODEL: SYN AUGUSTINE 847",
+            "qty": "2,746 SF",
+            "unit": ""
+          }
+        },
+        {
+          "how_measured": "from table row",
+          "sheet_reference": "24-069",
+          "source_row": {
+            "desc": "PROPOSED PUTTING GREEN\nMANUFACTURER: SYN LAWN\nMODEL: SYN AUGUSTINE 847",
+            "qty": "787 SF",
+            "unit": ""
+          }
+        },
+        {
+          "how_measured": "from table row",
+          "sheet_reference": "24-069",
+          "source_row": {
+            "desc": "PROPOSED 4\" ARTIFICIAL TURF INLAY BY THE POOL\nDECK\nMANUFACTURER: SYN LAWN\nMODEL: SYN AUGUSTINE 847",
+            "qty": "74 SF",
+            "unit": ""
+          }
+        },
+        {
+          "how_measured": "from table row",
+          "sheet_reference": "24-069",
+          "source_row": {
+            "desc": "PROPOSE 6\" ARTIFICIAL TURF INLAY BY THE\nDRIVEWAY\nMANUFACTURER: SYN LAWN\nMODEL: SYN AUGUSTINE 847",
+            "qty": "225 SF",
+            "unit": ""
+          }
+        },
+        {
+          "how_measured": "from table row",
+          "sheet_reference": "24-069",
+          "source_row": {
+            "desc": "SOD",
+            "qty": "489 SF",
+            "unit": ""
+          }
+        }
+      ]
+    },
+    "Concrete_Patio": {
+      "quantity": 0,
+      "unit": "UNKNOWN",
+      "provenance": []
+    },
+    "Concrete_Walkway": {
+      "quantity": 0,
+      "unit": "UNKNOWN",
+      "provenance": []
+    },
+    "Concrete_Driveway": {
+      "quantity": 2732.0,
+      "unit": "EA",
+      "provenance": [
+        {
+          "how_measured": "from table row",
+          "sheet_reference": "24-069",
+          "source_row": {
+            "desc": "PROPOSED DRIVEWAY FIELD\nDISTRIBUTOR: HARDSCAPE.COM\nMODEL: 3CM PIETRA DI VALS PORCELAIN PAVERS\nSIZE: 16\" X 32\"\nPATTERN: SUBWAY\nBASE: 6\" CONCRETE BASE",
+            "qty": "2,448 SF",
+            "unit": ""
+          }
+        },
+        {
+          "how_measured": "from table row",
+          "sheet_reference": "24-069",
+          "source_row": {
+            "desc": "PROPOSED DRIVEWAY BORDER\nDISTRIBUTOR: HARDSCAPE.COM\nMODEL: 3CM PIETRA DI VALS PORCELAIN PAVERS\nSIZE: 12\" X 24\"\nPATTERN: SAILOR COURSE\nBASE: 6\" CONCRETE BASE",
+            "qty": "284 LF",
+            "unit": ""
+          }
+        }
+      ]
+    },
+    "Retaining_Wall": {
+      "quantity": 373.0,
+      "unit": "EA",
+      "provenance": [
+        {
+          "how_measured": "from table row",
+          "sheet_reference": "24-069",
+          "source_row": {
+            "desc": "PROPOSED RETAINING C.B.S. WALL",
+            "qty": "373 LF",
+            "unit": ""
+          }
+        }
+      ]
+    },
+    "Garden_Wall": {
+      "quantity": 0,
+      "unit": "UNKNOWN",
+      "provenance": []
+    },
+    "Spa_Dimensions": {
+      "quantity": null,
+      "unit": null,
+      "provenance": []
+    },
+    "Pool_Deck": {
+      "quantity": 2291.0,
+      "unit": "EA",
+      "provenance": [
+        {
+          "how_measured": "from table row",
+          "sheet_reference": "24-069",
+          "source_row": {
+            "desc": "PROPOSED POOL DECK PAVER\nDISTRIBUTOR: HARDSCAPE.COM\nMODEL: 2CM BEACH BEIGE PORCELAIN PAVERS\nSIZE: 24\" X 48\"\nPATTERN: SUBWAY\nBASE: 4\" CONCRETE BASE",
+            "qty": "2,135 SF",
+            "unit": ""
+          }
+        },
+        {
+          "how_measured": "from table row",
+          "sheet_reference": "24-069",
+          "source_row": {
+            "desc": "PROPOSED POOL COPING\nDISTRIBUTOR: HARDSCAPE.COM\nMODEL: 2CM BEACH BEIGE PORCELAIN PAVERS\nSIZE: 12\" X 24\"\nPATTERN: SAILOR COURSE\nBASE: 4\" CONCRETE BASE",
+            "qty": "156 LF",
+            "unit": ""
+          }
+        }
+      ]
+    },
+    "Stone_Patio": {
+      "quantity": 0,
+      "unit": "UNKNOWN",
+      "provenance": []
+    },
+    "Stone_Walkway": {
+      "quantity": 0,
+      "unit": "UNKNOWN",
+      "provenance": []
+    },
+    "Gravel_Area": {
+      "quantity": 172.0,
+      "unit": "EA",
+      "provenance": [
+        {
+          "how_measured": "from table row",
+          "sheet_reference": "24-069",
+          "source_row": {
+            "desc": "PROPOSED GRAVEL SET ON LANDSCAPE FABRIC\nWITH ALUMINUM EDGING",
+            "qty": "172 SF",
+            "unit": ""
+          }
+        }
+      ]
+    },
+    "Mulch_Area": {
+      "quantity": 0,
+      "unit": "UNKNOWN",
+      "provenance": []
+    },
+    "Irrigation_System": {
+      "quantity": 0,
+      "unit": "UNKNOWN",
+      "provenance": []
+    },
+    "Landscape_Lighting": {
+      "quantity": 0,
+      "unit": "UNKNOWN",
+      "provenance": []
+    },
+    "Drainage_System": {
+      "quantity": 0,
+      "unit": "UNKNOWN",
+      "provenance": []
+    }
+  }
+}

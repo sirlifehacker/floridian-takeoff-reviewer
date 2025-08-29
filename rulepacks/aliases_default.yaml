@@ -1,0 +1,91 @@
+aliases:
+  Turf_Area:
+    - "turf"
+    - "grass"
+    - "sod"
+    - "lawn"
+    - "seed"
+  
+  Concrete_Patio:
+    - "concrete.*patio"
+    - "patio.*concrete"
+    - "cement.*patio"
+    - "patio.*cement"
+  
+  Concrete_Walkway:
+    - "concrete.*walk"
+    - "walk.*concrete"
+    - "sidewalk"
+    - "path.*concrete"
+    - "concrete.*path"
+  
+  Concrete_Driveway:
+    - "concrete.*drive"
+    - "drive.*concrete"
+    - "cement.*drive"
+    - "driveway"
+  
+  Retaining_Wall:
+    - "retaining.*wall"
+    - "wall.*retaining"
+    - "retention.*wall"
+    - "block.*wall"
+    - "cmu.*wall"
+  
+  Garden_Wall:
+    - "garden.*wall"
+    - "wall.*garden"
+    - "decorative.*wall"
+    - "planter.*wall"
+  
+  Spa_Dimensions:
+    - "spa"
+    - "hot.*tub"
+    - "jacuzzi"
+  
+  Pool_Deck:
+    - "pool.*deck"
+    - "deck.*pool"
+    - "pool.*surround"
+    - "pool.*coping"
+  
+  Stone_Patio:
+    - "stone.*patio"
+    - "patio.*stone"
+    - "flagstone.*patio"
+    - "pavers.*patio"
+  
+  Stone_Walkway:
+    - "stone.*walk"
+    - "walk.*stone"
+    - "flagstone.*walk"
+    - "pavers.*walk"
+  
+  Gravel_Area:
+    - "gravel"
+    - "crushed.*stone"
+    - "decomposed.*granite"
+    - "dg"
+  
+  Mulch_Area:
+    - "mulch"
+    - "bark"
+    - "wood.*chips"
+  
+  Irrigation_System:
+    - "irrigation"
+    - "sprinkler"
+    - "drip"
+    - "watering"
+  
+  Landscape_Lighting:
+    - "lighting"
+    - "lights"
+    - "outdoor.*light"
+    - "landscape.*light"
+  
+  Drainage_System:
+    - "drainage"
+    - "drain"
+    - "catch.*basin"
+    - "french.*drain"

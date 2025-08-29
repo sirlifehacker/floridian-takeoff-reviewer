@@ -1,0 +1,16 @@
+item_type,quantity,unit,how_measured,confidence,source
+Turf_Area,2500.0,SF,from plan label,90,gpt
+Concrete_Patio,600.0,SF,from plan label,85,gpt
+Concrete_Walkway,200.0,LF,estimated from scale,80,gpt
+Concrete_Driveway,0.0,,gpt_fallback,70,gpt
+Retaining_Wall,50.0,LF,estimated from scale,75,gpt
+Garden_Wall,0.0,,gpt_fallback,70,gpt
+Spa_Dimensions,0.0,,gpt_fallback,70,gpt
+Pool_Deck,300.0,SF,from plan label,95,gpt
+Stone_Patio,0.0,,gpt_fallback,70,gpt
+Stone_Walkway,0.0,,gpt_fallback,70,gpt
+Gravel_Area,0.0,,gpt_fallback,70,gpt
+Mulch_Area,0.0,,gpt_fallback,70,gpt
+Irrigation_System,0.0,,gpt_fallback,70,gpt
+Landscape_Lighting,0.0,,gpt_fallback,70,gpt
+Drainage_System,0.0,,gpt_fallback,70,gpt

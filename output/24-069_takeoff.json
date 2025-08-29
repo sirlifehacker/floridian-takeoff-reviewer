@@ -1,0 +1,165 @@
+{
+  "plan_id": "24-069",
+  "items": {
+    "Turf_Area": {
+      "quantity": 2500.0,
+      "unit": "SF",
+      "how_measured": "from plan label",
+      "confidence": 90,
+      "sources": [
+        {
+          "page": "page_2.png",
+          "raw": {
+            "item_type": "Turf_Area",
+            "quantity": 2500,
+            "unit": "SF",
+            "how_measured": "from plan label",
+            "confidence": 90
+          }
+        }
+      ]
+    },
+    "Concrete_Patio": {
+      "quantity": 600.0,
+      "unit": "SF",
+      "how_measured": "from plan label",
+      "confidence": 85,
+      "sources": [
+        {
+          "page": "page_2.png",
+          "raw": {
+            "item_type": "Concrete_Patio",
+            "quantity": 600,
+            "unit": "SF",
+            "how_measured": "from plan label",
+            "confidence": 85
+          }
+        }
+      ]
+    },
+    "Concrete_Walkway": {
+      "quantity": 200.0,
+      "unit": "LF",
+      "how_measured": "estimated from scale",
+      "confidence": 80,
+      "sources": [
+        {
+          "page": "page_2.png",
+          "raw": {
+            "item_type": "Concrete_Walkway",
+            "quantity": 200,
+            "unit": "LF",
+            "how_measured": "estimated from scale",
+            "confidence": 80
+          }
+        }
+      ]
+    },
+    "Concrete_Driveway": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Retaining_Wall": {
+      "quantity": 50.0,
+      "unit": "LF",
+      "how_measured": "estimated from scale",
+      "confidence": 75,
+      "sources": [
+        {
+          "page": "page_2.png",
+          "raw": {
+            "item_type": "Retaining_Wall",
+            "quantity": 50,
+            "unit": "LF",
+            "how_measured": "estimated from scale",
+            "confidence": 75
+          }
+        }
+      ]
+    },
+    "Garden_Wall": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Spa_Dimensions": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Pool_Deck": {
+      "quantity": 300.0,
+      "unit": "SF",
+      "how_measured": "from plan label",
+      "confidence": 95,
+      "sources": [
+        {
+          "page": "page_2.png",
+          "raw": {
+            "item_type": "Pool_Deck",
+            "quantity": 300,
+            "unit": "SF",
+            "how_measured": "from plan label",
+            "confidence": 95
+          }
+        }
+      ]
+    },
+    "Stone_Patio": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Stone_Walkway": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Gravel_Area": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Mulch_Area": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Irrigation_System": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Landscape_Lighting": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Drainage_System": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    }
+  }
+}

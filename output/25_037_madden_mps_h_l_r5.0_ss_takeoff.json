@@ -1,0 +1,222 @@
+{
+  "plan_id": "25_037_madden_mps_h_l_r5.0_ss",
+  "items": {
+    "Turf_Area": {
+      "quantity": 375.0,
+      "unit": "SF",
+      "how_measured": "from plan label",
+      "confidence": 90,
+      "sources": [
+        {
+          "pages": [
+            "25-037-MADDEN-MPS-H-L-R5.0-SS-1.png",
+            "25-037-MADDEN-MPS-H-L-R5.0-SS-2.png"
+          ],
+          "raw": {
+            "item_type": "Turf_Area",
+            "quantity": 375,
+            "unit": "SF",
+            "how_measured": "from plan label",
+            "confidence": 90
+          }
+        }
+      ]
+    },
+    "Concrete_Patio": {
+      "quantity": 600.0,
+      "unit": "SF",
+      "how_measured": "from plan label",
+      "confidence": 90,
+      "sources": [
+        {
+          "pages": [
+            "25-037-MADDEN-MPS-H-L-R5.0-SS-1.png",
+            "25-037-MADDEN-MPS-H-L-R5.0-SS-2.png"
+          ],
+          "raw": {
+            "item_type": "Concrete_Patio",
+            "quantity": 600,
+            "unit": "SF",
+            "how_measured": "from plan label",
+            "confidence": 90
+          }
+        }
+      ]
+    },
+    "Concrete_Walkway": {
+      "quantity": 75.0,
+      "unit": "LF",
+      "how_measured": "estimated from scale",
+      "confidence": 85,
+      "sources": [
+        {
+          "pages": [
+            "25-037-MADDEN-MPS-H-L-R5.0-SS-1.png",
+            "25-037-MADDEN-MPS-H-L-R5.0-SS-2.png"
+          ],
+          "raw": {
+            "item_type": "Concrete_Walkway",
+            "quantity": 75,
+            "unit": "LF",
+            "how_measured": "estimated from scale",
+            "confidence": 85
+          }
+        }
+      ]
+    },
+    "Concrete_Driveway": {
+      "quantity": 2800.0,
+      "unit": "SF",
+      "how_measured": "from plan label",
+      "confidence": 95,
+      "sources": [
+        {
+          "pages": [
+            "25-037-MADDEN-MPS-H-L-R5.0-SS-1.png",
+            "25-037-MADDEN-MPS-H-L-R5.0-SS-2.png"
+          ],
+          "raw": {
+            "item_type": "Concrete_Driveway",
+            "quantity": 2800,
+            "unit": "SF",
+            "how_measured": "from plan label",
+            "confidence": 95
+          }
+        }
+      ]
+    },
+    "Retaining_Wall": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Garden_Wall": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Spa_Dimensions": {
+      "quantity": 64.0,
+      "unit": "SF",
+      "how_measured": "from plan label",
+      "confidence": 100,
+      "sources": [
+        {
+          "pages": [
+            "25-037-MADDEN-MPS-H-L-R5.0-SS-1.png",
+            "25-037-MADDEN-MPS-H-L-R5.0-SS-2.png"
+          ],
+          "raw": {
+            "item_type": "Spa_Dimensions",
+            "quantity": 64,
+            "unit": "SF",
+            "how_measured": "from plan label",
+            "confidence": 100
+          }
+        }
+      ]
+    },
+    "Pool_Deck": {
+      "quantity": 900.0,
+      "unit": "SF",
+      "how_measured": "from plan label",
+      "confidence": 95,
+      "sources": [
+        {
+          "pages": [
+            "25-037-MADDEN-MPS-H-L-R5.0-SS-1.png",
+            "25-037-MADDEN-MPS-H-L-R5.0-SS-2.png"
+          ],
+          "raw": {
+            "item_type": "Pool_Deck",
+            "quantity": 900,
+            "unit": "SF",
+            "how_measured": "from plan label",
+            "confidence": 95
+          }
+        }
+      ]
+    },
+    "Stone_Patio": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Stone_Walkway": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Gravel_Area": {
+      "quantity": 600.0,
+      "unit": "SF",
+      "how_measured": "from plan label",
+      "confidence": 85,
+      "sources": [
+        {
+          "pages": [
+            "25-037-MADDEN-MPS-H-L-R5.0-SS-1.png",
+            "25-037-MADDEN-MPS-H-L-R5.0-SS-2.png"
+          ],
+          "raw": {
+            "item_type": "Gravel_Area",
+            "quantity": 600,
+            "unit": "SF",
+            "how_measured": "from plan label",
+            "confidence": 85
+          }
+        }
+      ]
+    },
+    "Mulch_Area": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Irrigation_System": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Landscape_Lighting": {
+      "quantity": 6.0,
+      "unit": "units",
+      "how_measured": "from plan label",
+      "confidence": 80,
+      "sources": [
+        {
+          "pages": [
+            "25-037-MADDEN-MPS-H-L-R5.0-SS-1.png",
+            "25-037-MADDEN-MPS-H-L-R5.0-SS-2.png"
+          ],
+          "raw": {
+            "item_type": "Landscape_Lighting",
+            "quantity": 6,
+            "unit": "units",
+            "how_measured": "from plan label",
+            "confidence": 80
+          }
+        }
+      ]
+    },
+    "Drainage_System": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    }
+  }
+}

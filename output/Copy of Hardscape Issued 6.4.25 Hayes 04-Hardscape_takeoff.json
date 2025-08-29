@@ -1,0 +1,110 @@
+{
+  "plan_id": "Copy of Hardscape Issued 6.4.25 Hayes 04-Hardscape",
+  "items": {
+    "Turf_Area": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Concrete_Patio": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Concrete_Walkway": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Concrete_Driveway": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Retaining_Wall": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Garden_Wall": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Spa_Dimensions": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Pool_Deck": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Stone_Patio": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Stone_Walkway": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Gravel_Area": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Mulch_Area": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Irrigation_System": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Landscape_Lighting": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    },
+    "Drainage_System": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70,
+      "sources": []
+    }
+  }
+}

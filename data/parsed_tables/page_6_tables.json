@@ -1,0 +1,718 @@
+[
+  [
+    [
+      "",
+      null,
+      null
+    ],
+    [
+      "ECNEDISER\nSEGAMI\n,ELBAT\n77433\nEVIRD\n&\nNOITISOPSID\nSELUDEHCS\nELGAE\nLF\n,RETIPUJ\nNEDDAM\n683\nSTNALP\nEERT",
+      null,
+      null
+    ],
+    [
+      "DATE:",
+      "8/18/25",
+      null
+    ],
+    [
+      "DESIGNER:",
+      "MH",
+      null
+    ],
+    [
+      "CAD:",
+      "LC",
+      null
+    ],
+    [
+      "PROJECT NO.:\n25-037",
+      null,
+      null
+    ],
+    [
+      "REVISION:",
+      null,
+      "R5"
+    ],
+    [
+      "",
+      null,
+      null
+    ],
+    [
+      "SCALE: N.T.S.",
+      null,
+      null
+    ],
+    [
+      "DRAWING CODE:\nL2",
+      null,
+      null
+    ],
+    [
+      "SHEET NO.:\n06 07\nOF",
+      null,
+      null
+    ]
+  ],
+  [
+    [
+      "TREE DISPOSITION TABLE",
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "CODE",
+      "BOTANICAL NAME",
+      "COMMON NAME",
+      "SPECIFICATIONS",
+      "CONDITION",
+      "DISPOSITION"
+    ],
+    [
+      "EXISTING PALMS",
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "CER01",
+      "CHAMAEDOREA ERUMPENS",
+      "BAMBOO PALM",
+      "12' HT. X 9' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "CER02",
+      "CHAMAEDOREA ERUMPENS",
+      "BAMBOO PALM",
+      "12' HT. X 9' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "CN01",
+      "COCOS NUCIFERA",
+      "COCONUT PALM",
+      "35' HT. X 16' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "CN02",
+      "COCOS NUCIFERA",
+      "COCONUT PALM",
+      "35' HT. X 16' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "DL01",
+      "DYPSIS LUTESCENS",
+      "ARECA PALM",
+      "18' HT. X 12' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "DL02",
+      "DYPSIS LUTESCENS",
+      "ARECA PALM",
+      "14' HT. X 9' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "DL03",
+      "DYPSIS LUTESCENS",
+      "ARECA PALM",
+      "14' HT. X 9' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "DL04",
+      "DYPSIS LUTESCENS",
+      "ARECA PALM",
+      "17' HT. X 14' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "DL05",
+      "DYPSIS LUTESCENS",
+      "ARECA PALM",
+      "18' HT. X 14' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "DL05",
+      "DYPSIS LUTESCENS",
+      "ARECA PALM",
+      "8' HT. X 8' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "EP01",
+      "EXISTING PALM",
+      "UNIDENTIFIED",
+      "27' HT. X 15' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "HL01",
+      "HYOPHORBE LAGENICAULIS",
+      "BOTTLE PALM",
+      "10' HT. X 8' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "LCD01",
+      "LIVISTONA CARINENSIS",
+      "CHINESE FAN PALM",
+      "20' HT. X 10' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "LC01",
+      "LIVISTONA CARINENSIS",
+      "CHINESE FAN PALM",
+      "20' HT. X 10' SPR., DOUBLE TRUNK",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "LC02",
+      "LIVISTONA CARINENSIS",
+      "CHINESE FAN PALM",
+      "14' HT. X 12' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "LC03",
+      "LIVISTONA CARINENSIS",
+      "CHINESE FAN PALM",
+      "18' HT. X 16' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "LC04",
+      "LIVISTONA CARINENSIS",
+      "CHINESE FAN PALM",
+      "18' HT. X 16' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "LC05",
+      "LIVISTONA CARINENSIS",
+      "CHINESE FAN PALM",
+      "25' HT. X 11' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "PR01",
+      "PHOENIX ROEBELENII",
+      "PYGMY DATE PALM",
+      "15' HT. X 9' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "PRD01",
+      "PHOENIX ROEBELENII",
+      "PYGMY DATE PALM",
+      "10' HT. X 7' SPR., DOUBLETRUNK",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "PRD02",
+      "PHOENIX ROEBELENII",
+      "PYGMY DATE PALM",
+      "12' HT. X 15' SPR., DOUBLETRUNK",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "PRM01",
+      "PHOENIX ROEBELENII",
+      "PYGMY DATE PALM",
+      "10' HT. X 10' SPR., MULTI-TRUNK",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "PRQ01",
+      "PHOENIX ROEBELENII",
+      "PYGMY DATE PALM",
+      "12' HT. X 14' SPR., QUAD TRUNK",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "PRT01",
+      "PHOENIX ROEBELENII",
+      "PYGMY DATE PALM",
+      "8' HT. X 6' SPR., TRIPLE TRUNK",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "EXISTING TREES",
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "ET01",
+      "EXISTING TREE",
+      "EXISTING TREE",
+      "14' HT. X 9' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "ET02",
+      "EXISTING TREE",
+      "EXISTING TREE",
+      "23' HT. X 18' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "CQU01",
+      "CLERODENDRUM QUADRILOCULARE",
+      "STARBURST CLERODENDRUM",
+      "12' HT. X 8' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "CQU02",
+      "CLERODENDRUM QUADRILOCULARE",
+      "STARBURST CLERODENDRUM",
+      "16' HT. X 9' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "CQU03",
+      "CLERODENDRUM QUADRILOCULARE",
+      "STARBURST CLERODENDRUM",
+      "22' HT. X 11' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "JIN01",
+      "JATROPHA INTEGERRIMA",
+      "PEREGRINA",
+      "12' HT. X 8' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "PLI01",
+      "PSIDIUM LITTORALE",
+      "CATTLEY GUAVA",
+      "13' HT. X 10' SPR.",
+      "GOOD",
+      "REMOVE"
+    ],
+    [
+      "QL01",
+      "QUERCUS LAURIFOLIA",
+      "LAUREL OAK",
+      "35' HT. X 54' SPR., TREE TAG #411",
+      "GOOD",
+      "REMAIN"
+    ],
+    [
+      "QL02",
+      "QUERCUS LAURIFOLIA",
+      "LAUREL OAK",
+      "30' HT. X 35' SPR., TREE TAG #409",
+      "GOOD",
+      "REMAIN"
+    ],
+    [
+      "CONDITION=GOOD, FAIR OR POOR; DISPOSITION=REMAIN, REMOVE OR RELOCATE",
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ],
+  [
+    [
+      "PLANTS SCHEDULE",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "CODE",
+      "QTY",
+      "BOTANICAL NAME",
+      "COMMON NAME",
+      "SPECIFICATION",
+      "SPACING",
+      "REMARKS"
+    ],
+    [
+      "TREES",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "*CRO",
+      "4",
+      "CLUSIA ROSEA",
+      "AUTOGRAPH TREE",
+      "200 GAL., 18\" HT. X 12' SPR., 4\" CAL.,\nSPECIMEN, STD.",
+      "A.S.",
+      "FLORIDA #1"
+    ],
+    [
+      "*EDE",
+      "14",
+      "ELAEOCARPUS DECIPIENS",
+      "JAPANESE BLUEBERRY TREE",
+      "45 GAL., 14' HT., STD.",
+      "A.S.",
+      "FLORIDA #1"
+    ],
+    [
+      "CLM1",
+      "3",
+      "CITRUS X LIMON 'MEYER'",
+      "MEYER LEMON",
+      "25 GAL., 5' - 6' HT., STD.",
+      "A.S.",
+      "FLORIDA #1"
+    ],
+    [
+      "GSP",
+      "4",
+      "GARCINIA SPICATA",
+      "GARCINIA",
+      "45 GAL., 7' - 8' HT.",
+      "A.S.",
+      ""
+    ],
+    [
+      "LIG",
+      "8",
+      "LIGUSTRUM",
+      "PRIVET",
+      "100 GAL., 9' HT. X 10' SPR.",
+      "A.S.",
+      "FLORIDA #1"
+    ],
+    [
+      "ACCENT SHRUBS",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "BMA",
+      "69",
+      "BOUGAINVILLEA X 'MS. ALICE'",
+      "MS. ALICE BOUGAINVILLEA",
+      "7 GAL., BUSH",
+      "24\" O.C.",
+      "FLORIDA #1"
+    ],
+    [
+      "EMG1",
+      "6",
+      "EUGENIA MYRTIFOLIA 'COMPACTA'",
+      "DWARF BRUSH CHERRY",
+      "7 GAL., GLOBE SHAPE",
+      "A.S.",
+      "FLORIDA #1"
+    ],
+    [
+      "NOW",
+      "22",
+      "NERIUM OLEANDER 'WHITE'",
+      "DWARF OLEANDER 'WHITE'",
+      "7 GAL.",
+      "36\" O.C.",
+      "FLORIDA #1"
+    ],
+    [
+      "HEDGES",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "VOA",
+      "344",
+      "VIBURNUM ODORATISSIMUM AWABUKI",
+      "AWABUKI VIBURNUM",
+      "7 GAL., 2.5' HT.",
+      "12\" O.C.",
+      "FLORIDA #1"
+    ],
+    [
+      "VOA1",
+      "194",
+      "VIBURNUM ODORATISSIMUM AWABUKI",
+      "AWABUKI VIBURNUM",
+      "45 GAL., 8' HT.",
+      "24\" O.C.",
+      "FLORIDA #1"
+    ],
+    [
+      "POTTED PLANTS",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "BOA1",
+      "6",
+      "BEGONIA ODORATA 'ALBA'",
+      "WHITE BEGONIA",
+      "3 GAL.",
+      "A.S.",
+      "FLORIDA #1"
+    ],
+    [
+      "CLM",
+      "2",
+      "CITRUS X LIMON 'MEYER'",
+      "MEYER LEMON",
+      "25 GAL., 5' - 6' HT., STD.",
+      "A.S.",
+      "FLORIDA #1"
+    ],
+    [
+      "EMG",
+      "4",
+      "EUGENIA MYRTIFOLIA 'COMPACTA'",
+      "DWARF BRUSH CHERRY",
+      "7 GAL., GLOBE SHAPE, IN POT",
+      "A.S.",
+      "FLORIDA #1"
+    ],
+    [
+      "PAA",
+      "12",
+      "PLUMBAGO AURICULATA 'ALBA'",
+      "WHITE CAPE PLUMBAGO",
+      "3 GAL., IN POT",
+      "A.S.",
+      "FLORIDA #1"
+    ],
+    [
+      "VINES",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "BMA1",
+      "4",
+      "BOUGAINVILLEA X 'MS. ALICE'",
+      "MS. ALICE BOUGAINVILLEA",
+      "15 GAL., TRELLIS",
+      "A.S.",
+      "FLORIDA #1"
+    ],
+    [
+      "CUV",
+      "29",
+      "COCCOLOBA UVIFERA",
+      "SEA PLUM",
+      "7 GAL., ON TRELLIS",
+      "36\" O.C.",
+      "FLORIDA #1"
+    ],
+    [
+      "FPU",
+      "74",
+      "FICUS PUMILA",
+      "CREEPING FIG",
+      "3 GAL.",
+      "12\" O.C.",
+      "FLORIDA #1"
+    ],
+    [
+      "TJ",
+      "34",
+      "TRACHELOSPERMUM JASMINOIDES",
+      "CONFEDERATE JASMINE",
+      "15 GAL., ON A 45\u00b0 WIRE TRELLIS",
+      "24\" O.C.",
+      "FLORIDA #1"
+    ],
+    [
+      "SHRUBS & GROUNDCOVERS",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "BOA",
+      "530",
+      "BEGONIA ODORATA 'ALBA'",
+      "WHITE BEGONIA",
+      "3 GAL.",
+      "12\" O.C.",
+      "FLORIDA #1"
+    ],
+    [
+      "CME",
+      "58",
+      "CARISSA MACROCARPA 'EMERALD\nBLANKET'",
+      "EMERALD BLANKET NATAL PLUM",
+      "1 GAL.",
+      "12\" O.C.",
+      "FLORIDA #1"
+    ],
+    [
+      "ELG",
+      "97",
+      "ERNODEA LITTORALIS",
+      "GOLDEN CREEPER",
+      "3 GAL.",
+      "18\" O.C.",
+      "FLORIDA #1"
+    ],
+    [
+      "FMG",
+      "87",
+      "FICUS MICROCARPA 'GREEN ISLAND'",
+      "GIFICUS 'GREEN ISLAND'",
+      "7 GAL.",
+      "24\" O.C.",
+      "FLORIDA #1"
+    ],
+    [
+      "IHA",
+      "28",
+      "IMPATIENS HAWKERI 'WHITE'",
+      "NEW GUINEA IMPATIENS 'WHITE'",
+      "1 GAL.",
+      "12\" O.C.",
+      "FLORIDA #1"
+    ],
+    [
+      "LMS",
+      "20",
+      "LIRIOPE MUSCARI 'SUPER BLUE'",
+      "LIRIOPE 'SUPER BLUE'",
+      "1 GAL.",
+      "12\" O.C.",
+      "FLORIDA #1"
+    ],
+    [
+      "PO",
+      "324",
+      "PEPEROMIA OBTUSIFOLIA",
+      "BABY RUBBERPLANT",
+      "1 GAL.",
+      "12\" O.C.",
+      "FLORIDA #1"
+    ],
+    [
+      "TA",
+      "512",
+      "TRACHELOSPERMUM ASIATICUM 'MINIMA'",
+      "ASIATIC JASMINE",
+      "1 GAL.",
+      "12\" O.C.",
+      "FLORIDA #1"
+    ],
+    [
+      "MULCH",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "PMX",
+      "5,242 SF",
+      "BROWN MULCH",
+      "",
+      "2 CU FT BAG",
+      "",
+      ""
+    ],
+    [
+      "ARTIFICIAL TURF",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "",
+      "3,117 SF",
+      "ARTIFICIAL TURF",
+      "",
+      "MANUFACTURER: SYN LAWN\nMODEL: SYN AUGUSTINE 847",
+      "",
+      ""
+    ],
+    [
+      "* = TREE/PALMS COUNT AS TREE CREDIT.",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ]
+]

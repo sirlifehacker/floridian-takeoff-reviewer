@@ -1,0 +1,319 @@
+[
+  [
+    [
+      "STEEL REINFORCEMENT",
+      null,
+      null,
+      null
+    ],
+    [
+      "BAR\nSIZE",
+      "NOMINAL\nDIA",
+      "GRADE",
+      "Fy, MIN YIELD\nSTRENGTH"
+    ],
+    [
+      "#3",
+      "3/8\" (10 MM)",
+      "40",
+      "40,000 PSI\n(300 MPA)"
+    ],
+    [
+      "#4",
+      "1/2\" (13 MM)",
+      null,
+      null
+    ],
+    [
+      "#4",
+      "1/2\" (13 MM)",
+      "60",
+      "60,000 PSI\n(420 MPA)"
+    ],
+    [
+      "#5",
+      "5/8\" (16 MM)",
+      "60",
+      "60,000 PSI\n(420 MPA)"
+    ],
+    [
+      "#6",
+      "3/4\" (19 MM)",
+      null,
+      null
+    ],
+    [
+      "#7",
+      "7/8\" (22MM)",
+      null,
+      null
+    ],
+    [
+      "#8",
+      "1\" (25MM)",
+      null,
+      null
+    ],
+    [
+      "#9",
+      "1-1/8\" (29MM)",
+      null,
+      null
+    ],
+    [
+      "#10",
+      "1-1/4\" (32MM)",
+      null,
+      null
+    ],
+    [
+      "#11",
+      "1-3/8\" (36MM)",
+      null,
+      null
+    ],
+    [
+      "#14",
+      "1-3/4\" (43MM)",
+      null,
+      null
+    ],
+    [
+      "#18",
+      "2-1/4\" (57MM)",
+      null,
+      null
+    ]
+  ],
+  [
+    [
+      "COMPRESSIVE STRENGTH",
+      null
+    ],
+    [
+      "DESCRIPTION",
+      "fc' AT 28 DAYS"
+    ],
+    [
+      "CHLORIDE EXPOSURE\n(SALT, BRACKISH\nWATER)",
+      "5,000 PSI (34.5 MPA)\n[ACI 318 4.2.2]"
+    ],
+    [
+      "FREEZE/THAW\nCONDITIONS",
+      "4,500 PSI (31.0 MPA)\n[ACI 318 4.2.2]"
+    ],
+    [
+      "CAISSONS, PIERS, PILES",
+      "4,000 PSI (27.6 MPA)"
+    ],
+    [
+      "GRADE BEAMS",
+      "4,000 PSI (27.6 MPA)"
+    ],
+    [
+      "SHOTCRETE\n(DRY-MIX GUNITE OR\nWET-MIX SHOTCRETE)",
+      "4,000 PSI (27.6 MPA)\n[ACI 318 4.2.2]\n[ACI 506R 6.3.3.2]"
+    ],
+    [
+      "CONTINUOUS FOOTINGS\nIN MODERATE EXPOSURE",
+      "3,000 PSI (20.7 MPA)\n[IBC 1904.2.2]"
+    ],
+    [
+      "SPREAD PAD FOOTINGS\nIN MODERATE EXPOSURE",
+      "3,000 PSI (20.7 MPA)\n[IBC 1904.2.2]"
+    ],
+    [
+      "SLAB ON GRADE\nIN MODERATE EXPOSURE",
+      "3,000 PSI (20.7 MPA)\n[IBC 1904.2.2]"
+    ],
+    [
+      "VERTICAL WALLS\nIN MODERATE EXPOSURE",
+      "3,000 PSI (20.7 MPA)\n[IBC 1904.2.2]"
+    ]
+  ],
+  [
+    [
+      "MIX DESIGN PARAMETERS",
+      null
+    ],
+    [
+      "DESCRIPTION",
+      "VALUE"
+    ],
+    [
+      "COARSE AGGREGATE",
+      "3/4\" (20MM) MAX [IBC\n1913.3]"
+    ],
+    [
+      "SHOTCRETE",
+      "7 SACK (658 LBS) MIN"
+    ],
+    [
+      "SLUMP",
+      "<5\""
+    ],
+    [
+      "COLOR",
+      "NONE"
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "",
+      null
+    ]
+  ],
+  [
+    [
+      "COMPRESSIVE STRENGTH",
+      null
+    ],
+    [
+      "DESCRIPTION",
+      "fm'"
+    ],
+    [
+      "MASONRY BLOCK",
+      "1,500 PSI (10.3 KPA)"
+    ],
+    [
+      "[CBC 1904.2.2]",
+      null
+    ]
+  ],
+  [
+    [
+      "REINFORCEMENT COVER",
+      null
+    ],
+    [
+      "LOCATION",
+      "MINIMUM\nCOVER"
+    ],
+    [
+      "CONCRETE CAST AGAINST AND\nPERMANENTLY EXPOSED TO EARTH",
+      "3\" (75MM)"
+    ],
+    [
+      "CONCRETE FORMED AND EXPOSED TO\nEARTH, WEATHER OR WATER",
+      "2\" (50MM)"
+    ],
+    [
+      "OTHER LOCATIONS, UNO",
+      "1-1/2\" (40MM)"
+    ],
+    [
+      "[ACI 318 7.7.1, 7.7.2 AND 7.7.3]",
+      null
+    ]
+  ],
+  [
+    [
+      "DATE"
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ],
+    [
+      ""
+    ]
+  ],
+  [
+    [
+      "PRESSURES ON FORMS",
+      null
+    ],
+    [
+      "RATE",
+      "PRESSURE OF\nVIBRATED CONCRETE"
+    ],
+    [
+      "1 FT/HR (300MM/HR)",
+      "330 PSF (15.8 KPA)"
+    ],
+    [
+      "2 FT/HR (600MM/HR)",
+      "510 PSF (24.4 KPA)"
+    ],
+    [
+      "3 FT/HR (900MM/HR)",
+      "690 PSF (33.0 KPA)"
+    ],
+    [
+      "4 FT/HR (1200MM/HR)",
+      "870 PSF (41.7 KPA)"
+    ],
+    [
+      "5 FT/HR (1500MM/HR)",
+      "1050 PSF (50.3 KPA)"
+    ],
+    [
+      "6 FT/HR (1800MM/HR)",
+      "1230 PSF (58.9 KPA)"
+    ],
+    [
+      "7 FT/HR (2100MM/HR)",
+      "1410 PSF (67.5 KPA)"
+    ],
+    [
+      "8 FT/HR (2400MM/HR)",
+      "1590 PSF (76.1 KPA)"
+    ],
+    [
+      "9 FT/HR (2700MM/HR)",
+      "1770 PSF (84.7 KPA)"
+    ],
+    [
+      "10 FT/HR (3000MM/HR)",
+      "1950 PSF (93.4 KPA)"
+    ],
+    [
+      "CARPENTRY BY GASPAR LEWIS",
+      null
+    ]
+  ]
+]

@@ -1,0 +1,299 @@
+{
+  "plan_id": "panther_black_diamond",
+  "items": {
+    "Turf_Area": {
+      "quantity": 1242.0,
+      "unit": "SF",
+      "how_measured": "from plan label",
+      "confidence": 90.0,
+      "sources": [
+        {
+          "pages": [
+            "page_1.png",
+            "page_2.png",
+            "page_3.png",
+            "page_4.png"
+          ],
+          "raw": {
+            "item_type": "Turf_Area",
+            "quantity": 1242,
+            "unit": "SF",
+            "how_measured": "from plan label",
+            "confidence": 90
+          }
+        }
+      ],
+      "status": "pending",
+      "assumptions": "",
+      "sheet_reference": ""
+    },
+    "Concrete_Patio": {
+      "quantity": 750.0,
+      "unit": "SF",
+      "how_measured": "from plan label",
+      "confidence": 85.0,
+      "sources": [
+        {
+          "pages": [
+            "page_1.png",
+            "page_2.png",
+            "page_3.png",
+            "page_4.png"
+          ],
+          "raw": {
+            "item_type": "Concrete_Patio",
+            "quantity": 632,
+            "unit": "SF",
+            "how_measured": "from plan label",
+            "confidence": 85
+          }
+        }
+      ],
+      "status": "pending",
+      "assumptions": "",
+      "sheet_reference": ""
+    },
+    "Concrete_Walkway": {
+      "quantity": 135.0,
+      "unit": "LF",
+      "how_measured": "estimated from scale",
+      "confidence": 80.0,
+      "sources": [
+        {
+          "pages": [
+            "page_1.png",
+            "page_2.png",
+            "page_3.png",
+            "page_4.png"
+          ],
+          "raw": {
+            "item_type": "Concrete_Walkway",
+            "quantity": 135,
+            "unit": "LF",
+            "how_measured": "estimated from scale",
+            "confidence": 80
+          }
+        }
+      ],
+      "status": "pending",
+      "assumptions": "",
+      "sheet_reference": ""
+    },
+    "Concrete_Driveway": {
+      "quantity": 600.0,
+      "unit": "SF",
+      "how_measured": "from plan label",
+      "confidence": 88.0,
+      "sources": [
+        {
+          "pages": [
+            "page_1.png",
+            "page_2.png",
+            "page_3.png",
+            "page_4.png"
+          ],
+          "raw": {
+            "item_type": "Concrete_Driveway",
+            "quantity": 600,
+            "unit": "SF",
+            "how_measured": "from plan label",
+            "confidence": 88
+          }
+        }
+      ],
+      "status": "pending",
+      "assumptions": "",
+      "sheet_reference": ""
+    },
+    "Retaining_Wall": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 1.0,
+      "sources": [],
+      "status": "pending",
+      "assumptions": "",
+      "sheet_reference": ""
+    },
+    "Garden_Wall": {
+      "quantity": 40.0,
+      "unit": "LF",
+      "how_measured": "estimated from scale",
+      "confidence": 75.0,
+      "sources": [
+        {
+          "pages": [
+            "page_1.png",
+            "page_2.png",
+            "page_3.png",
+            "page_4.png"
+          ],
+          "raw": {
+            "item_type": "Garden_Wall",
+            "quantity": 40,
+            "unit": "LF",
+            "how_measured": "estimated from scale",
+            "confidence": 75
+          }
+        }
+      ],
+      "status": "pending",
+      "assumptions": "",
+      "sheet_reference": ""
+    },
+    "Spa_Dimensions": {
+      "quantity": 120.0,
+      "unit": "SF",
+      "how_measured": "from plan label",
+      "confidence": 95.0,
+      "sources": [
+        {
+          "pages": [
+            "page_1.png",
+            "page_2.png",
+            "page_3.png",
+            "page_4.png"
+          ],
+          "raw": {
+            "item_type": "Spa_Dimensions",
+            "quantity": 120,
+            "unit": "SF",
+            "how_measured": "from plan label",
+            "confidence": 95
+          }
+        }
+      ],
+      "status": "pending",
+      "assumptions": "",
+      "sheet_reference": ""
+    },
+    "Pool_Deck": {
+      "quantity": 320.0,
+      "unit": "SF",
+      "how_measured": "from plan label",
+      "confidence": 90.0,
+      "sources": [
+        {
+          "pages": [
+            "page_1.png",
+            "page_2.png",
+            "page_3.png",
+            "page_4.png"
+          ],
+          "raw": {
+            "item_type": "Pool_Deck",
+            "quantity": 320,
+            "unit": "SF",
+            "how_measured": "from plan label",
+            "confidence": 90
+          }
+        }
+      ],
+      "status": "pending",
+      "assumptions": "",
+      "sheet_reference": ""
+    },
+    "Stone_Patio": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70.0,
+      "sources": [],
+      "status": "pending",
+      "assumptions": "",
+      "sheet_reference": ""
+    },
+    "Stone_Walkway": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70.0,
+      "sources": [],
+      "status": "pending",
+      "assumptions": "",
+      "sheet_reference": ""
+    },
+    "Gravel_Area": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70.0,
+      "sources": [],
+      "status": "pending",
+      "assumptions": "",
+      "sheet_reference": ""
+    },
+    "Mulch_Area": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70.0,
+      "sources": [],
+      "status": "pending",
+      "assumptions": "",
+      "sheet_reference": ""
+    },
+    "Irrigation_System": {
+      "quantity": 150.0,
+      "unit": "LF",
+      "how_measured": "estimated from scale",
+      "confidence": 1.0,
+      "sources": [
+        {
+          "pages": [
+            "page_1.png",
+            "page_2.png",
+            "page_3.png",
+            "page_4.png"
+          ],
+          "raw": {
+            "item_type": "Irrigation_System",
+            "quantity": 150,
+            "unit": "LF",
+            "how_measured": "estimated from scale",
+            "confidence": 70
+          }
+        }
+      ],
+      "status": "pending",
+      "assumptions": "",
+      "sheet_reference": ""
+    },
+    "Landscape_Lighting": {
+      "quantity": 0.0,
+      "unit": null,
+      "how_measured": "gpt_fallback",
+      "confidence": 70.0,
+      "sources": [],
+      "status": "pending",
+      "assumptions": "",
+      "sheet_reference": ""
+    },
+    "Drainage_System": {
+      "quantity": 100.0,
+      "unit": "LF",
+      "how_measured": "estimated from scale",
+      "confidence": 80.0,
+      "sources": [
+        {
+          "pages": [
+            "page_1.png",
+            "page_2.png",
+            "page_3.png",
+            "page_4.png"
+          ],
+          "raw": {
+            "item_type": "Drainage_System",
+            "quantity": 100,
+            "unit": "LF",
+            "how_measured": "estimated from scale",
+            "confidence": 80
+          }
+        }
+      ],
+      "status": "pending",
+      "assumptions": "",
+      "sheet_reference": ""
+    }
+  }
+}
